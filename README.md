@@ -1,8 +1,8 @@
 # Hi, I'm Areeba Mazhar 👋
 
 **Full Stack AI Developer** · React · Node.js · Python · MongoDB
-I build web apps and AI agents. Based in Pakistan, open to remote roles.
 
+I build web apps and AI agents. Based in Pakistan, open to remote roles.
 ## 🤖 AI Projects
 
 | Project | What it does | Stack | Links |
