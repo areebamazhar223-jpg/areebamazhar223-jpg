@@ -1,32 +1,41 @@
 # Hi, I'm Areeba Mazhar 👋
 
-**Full Stack AI Developer** · React · Node.js · Python · MongoDB
+**Junior Full-Stack Developer | MERN Stack | Python & AI Applications**
 
-I build web apps and AI agents. Based in Pakistan, open to remote roles.
-## 🤖 AI Projects
+Based in Faisalabad, Pakistan · Open to paid junior roles and remote opportunities.
 
-| Project | What it does | Stack | Links |
-|---|---|---|---|
-| **PaperTrail – AI PDF Chatbot** | Chat with your PDF documents and get context-aware answers using RAG | Python, LangChain, FastAPI, Streamlit, Ollama | [Code](https://github.com/areebamazhar223-jpg/papertrail-ai-pdf-chatbot) |
-| **Restaurant Order Agent** | AI agent that takes restaurant orders using LLM tool-calling, with a custom UI; orders saved to JSON | Python, FastAPI, Groq | [Code](https://github.com/areebamazhar223-jpg/restaurant-order-agent) |
+I build full-stack web applications and practical AI-powered tools. My work spans React interfaces, Node.js/Express APIs, Python backends, database integration, authentication, and LLM-powered workflows. I enjoy debugging, improving existing applications, and turning requirements into working software.
 
-## 🌐 Web Projects
+## What I work with
 
-| Project | What it does | Stack | Links |
-|---|---|---|---|
-| **Hospital Management** | Hospital management web app | React | [Live](https://hospital-managemnet-nine.vercel.app) |
-| **Internship Projects** | Collection of projects built during my internships | JavaScript | [Code](https://github.com/areebamazhar223-jpg/Internship-Projects) |
-| **Portfolio** | My personal portfolio website | HTML, CSS | [Live](https://areeba-tech.vercel.app) · [Code](https://github.com/areebamazhar223-jpg/Areeba-Portfolio) |
+- **Frontend:** React, JavaScript, HTML, CSS, Tailwind CSS, Bootstrap, Vite
+- **Backend:** Node.js, Express.js, Python, FastAPI, Django, Flask
+- **Databases:** MongoDB, PostgreSQL
+- **AI & automation:** LLM integration, RAG, LangChain, Ollama, AI chatbots, tool-calling workflows, n8n
+- **Quality & tooling:** Git, GitHub, Postman, REST APIs, debugging, automated testing
 
-## 🛠️ Tech Stack
+## Selected projects
 
-**Frontend:** HTML, CSS, JavaScript, React, TypeScript, Tailwind, Bootstrap
-**Backend:** Node.js, Express.js, Python (FastAPI, Django, Flask), PHP, Laravel
-**Database:** MongoDB
-**AI:** RAG, LangChain, Ollama, Groq / OpenAI / Anthropic API integration, tool-calling agents
+| Project | What it demonstrates | Technologies |
+| --- | --- | --- |
+| [LearnSmart LMS](https://github.com/areebamazhar223-jpg/Lms-Saas) | Learning management platform with student, instructor and admin workflows, courses, lessons, quizzes, assignments and certificates | React, Vite, Node.js, Express, MongoDB |
+| [HireAI](https://github.com/areebamazhar223-jpg/ai-hiring-platform) | Hiring platform with candidate/employer workflows, CV upload, skill extraction and application review | React, Python, FastAPI, MongoDB |
+| [PaperTrail AI PDF Chatbot](https://github.com/areebamazhar223-jpg/papertrail-ai-pdf-chatbot) | PDF question-answering application using retrieval-augmented generation and local LLM inference | Python, FastAPI, Streamlit, LangChain, FAISS, Ollama |
+| [Hospital Management System](https://github.com/areebamazhar223-jpg/Internship-Projects/tree/main/Hospital-Management-System) | Frontend demonstration with dashboards and patient, doctor, appointment and billing workflows | React, Vite, JavaScript, CSS, Vitest |
 
-## 📫 Contact
+## Experience & learning
 
-- Portfolio: [areeba-tech.vercel.app](https://areeba-tech.vercel.app)
-- LinkedIn: [areeba-mazhar](https://www.linkedin.com/in/areeba-mazhar-931a48310)
-- Email: areebamazhar886@gmail.com
+- Completed multiple internships and practical development assignments.
+- Participated in a NASA hackathon.
+- Continuously building and testing projects to strengthen full-stack and AI application development skills.
+
+## What I'm looking for
+
+I'm seeking a **paid Junior Full-Stack / MERN Developer, Python Backend Developer, Junior AI Engineer, or Software QA / Testing** opportunity. I'm open to remote roles and collaborative teams where I can contribute, learn, and deliver reliable features.
+
+## Connect
+
+- **LinkedIn:** [Areeba Mazhar](https://www.linkedin.com/in/areeba-mazhar-931a48310)
+- **Portfolio:** [areeba-tech.vercel.app](https://areeba-tech.vercel.app)
+- **Email:** areebamazhar886@gmail.com
+
